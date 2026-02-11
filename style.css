@@ -1,0 +1,6 @@
+body{background-color: #111; color: white;}
+main{width: 80%; max-width: 900px ;margin: 40px auto}
+h1{color: #00bcd4;}
+h2{color: #4fc3f7;}
+a{color: white;}
+a:hover{color: blue;}
